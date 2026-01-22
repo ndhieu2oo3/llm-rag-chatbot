@@ -1,0 +1,15 @@
+vllm==0.12.0
+streamlit==1.53.0
+requests==2.32.4
+python-dotenv==1.0.0
+sentence-transformers==5.2.0
+chromadb==1.4.1
+pypdf==6.6.0
+python-docx==1.2.0
+pandas==2.2.3
+openpyxl==3.1.5
+langchain==0.2.16
+numpy==1.26.4
+protobuf==6.33.4
+huggingface-hub==0.35.3
+pysqlite3-binary

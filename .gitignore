@@ -1,0 +1,12 @@
+./log
+
+./model
+
+*.pyc
+__pycache__/
+
+model
+model/*
+
+log/*
+log
