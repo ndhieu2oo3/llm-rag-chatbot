@@ -10,3 +10,6 @@ model/*
 
 log/*
 log
+
+data/*
+data
